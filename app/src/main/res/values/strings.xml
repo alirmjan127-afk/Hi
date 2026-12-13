@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">বাকির খাতা</string>
+    <string name="app_subtitle">দোকানের সহজ হিসাব</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">খাতা</string>
+    <string name="nav_backup">ব্যাকআপ</string>
+    <string name="cd_back">ফিরে যান</string>
+    <string name="cd_search">খুঁজুন</string>
+    <string name="cd_clear_search">খোঁজা মুছুন</string>
+    <string name="cd_add_customer">নতুন গ্রাহক যোগ করুন</string>
+    <string name="cd_edit_customer">গ্রাহকের তথ্য পরিবর্তন</string>
+    <string name="cd_delete_customer">গ্রাহক মুছুন</string>
+    <string name="cd_delete_transaction">লেনদেন মুছুন</string>
+    <string name="cd_call_customer">গ্রাহককে কল করুন</string>
+    <string name="cd_whatsapp_reminder">হোয়াটসঅ্যাপে মনে করিয়ে দিন</string>
+    <string name="cd_sms_reminder">এসএমএস-এ মনে করিয়ে দিন</string>
+    <string name="cd_backup_banner">নিরাপদ ফাইল ব্যাকআপের চিত্র</string>
+    <string name="cd_date_picker">তারিখ নির্বাচন করুন</string>
+
+    <!-- Home Dashboard -->
+    <string name="home_total_due_label">মোট পাওনা (সকল গ্রাহক)</string>
+    <string name="home_today_credit_label">আজকের বাকি</string>
+    <string name="home_today_payment_label">আজকের আদায়</string>
+    <string name="home_customer_list_title">গ্রাহক তালিকা</string>
+    <string name="home_sorted_by_due">সর্বোচ্চ বাকি আগে</string>
+    <string name="home_search_placeholder">নাম বা মোবাইল নম্বর লিখুন…</string>
+    <string name="home_add_customer_button">নতুন গ্রাহক</string>
+    <string name="home_empty_customers_title">কোনো গ্রাহক পাওয়া যায়নি</string>
+    <string name="home_empty_customers_subtitle">নতুন গ্রাহক যোগ করতে নিচের বোতামে চাপ দিন</string>
+    <string name="home_empty_search_subtitle">অন্য নাম বা মোবাইল নম্বর দিয়ে আবার চেষ্টা করুন</string>
+
+    <!-- Customer Status Labels -->
+    <string name="status_due">বাকি আছে</string>
+    <string name="status_settled">পরিশোধিত</string>
+    <string name="status_advance">অগ্রিম জমা</string>
+
+    <!-- Customer Detail -->
+    <string name="detail_current_due">বর্তমান বাকি</string>
+    <string name="detail_current_advance">অগ্রিম জমা আছে</string>
+    <string name="detail_no_due">কোনো বাকি নেই</string>
+    <string name="detail_credit_button">বাকি দিলাম</string>
+    <string name="detail_payment_button">টাকা পেলাম</string>
+    <string name="detail_whatsapp_button">হোয়াটসঅ্যাপে মনে করিয়ে দিন</string>
+    <string name="detail_sms_button">এসএমএস-এ মনে করিয়ে দিন</string>
+    <string name="detail_call_button">কল করুন</string>
+    <string name="detail_history_title">লেনদেনের ইতিহাস</string>
+    <string name="detail_empty_history">এখনো কোনো লেনদেন যোগ করা হয়নি</string>
+    <string name="detail_total_credit_given">মোট বাকি দেওয়া</string>
+    <string name="detail_total_payment_received">মোট আদায়</string>
+    <string name="detail_select_customer_prompt">হিসাব দেখতে বাম দিক থেকে একজন গ্রাহক নির্বাচন করুন</string>
+
+    <!-- Add/Edit Customer Dialog -->
+    <string name="dialog_add_customer_title">নতুন গ্রাহক যোগ করুন</string>
+    <string name="dialog_edit_customer_title">গ্রাহকের তথ্য পরিবর্তন</string>
+    <string name="field_customer_name">গ্রাহকের নাম</string>
+    <string name="field_customer_name_hint">যেমন: মোঃ রফিকুল ইসলাম</string>
+    <string name="field_customer_phone">মোবাইল নম্বর</string>
+    <string name="field_customer_phone_hint">যেমন: ০১৭১২৩৪৫৬৭৮</string>
+    <string name="error_name_required">অনুগ্রহ করে গ্রাহকের নাম লিখুন</string>
+    <string name="error_phone_required">অনুগ্রহ করে সঠিক মোবাইল নম্বর লিখুন</string>
+
+    <!-- Add Transaction Sheet -->
+    <string name="dialog_credit_title">বাকি দিলাম</string>
+    <string name="dialog_payment_title">টাকা পেলাম</string>
+    <string name="field_amount">টাকার পরিমাণ (৳)</string>
+    <string name="field_amount_hint">যেমন: ৫০০</string>
+    <string name="field_date">তারিখ</string>
+    <string name="field_note">বিবরণ / নোট (ঐচ্ছিক)</string>
+    <string name="field_note_credit_hint">যেমন: চাল, ডাল ও তেল</string>
+    <string name="field_note_payment_hint">যেমন: নগদ পরিশোধ</string>
+    <string name="action_full_due_payment">পুরো বাকি (%1$s)</string>
+    <string name="error_amount_invalid">অনুগ্রহ করে সঠিক টাকার পরিমাণ লিখুন</string>
+
+    <!-- Confirmation Dialogs -->
+    <string name="confirm_delete_customer_title">গ্রাহক মুছে ফেলবেন?</string>
+    <string name="confirm_delete_customer_message">%1$s এবং তাঁর সকল লেনদেনের ইতিহাস স্থায়ীভাবে মুছে যাবে।</string>
+    <string name="confirm_delete_tx_title">লেনদেন মুছে ফেলবেন?</string>
+    <string name="confirm_delete_tx_message">এই %1$s লেনদেনটি (%2$s) মুছে ফেললে বাকি পুনরায় হিসাব হবে।</string>
+    <string name="confirm_restore_title">ব্যাকআপ পুনরুদ্ধার করবেন?</string>
+    <string name="confirm_restore_message">বর্তমান ফোনের সকল হিসাব মুছে গিয়ে নির্বাচিত ফাইল থেকে %1$s জন গ্রাহক ও %2$s টি লেনদেন যোগ হবে।</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">সংরক্ষণ করুন</string>
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_delete">মুছে ফেলুন</string>
+    <string name="action_confirm">নিশ্চিত করুন</string>
+    <string name="action_ok">ঠিক আছে</string>
+
+    <!-- Backup & Restore Screen -->
+    <string name="backup_screen_title">ব্যাকআপ ও পুনরুদ্ধার</string>
+    <string name="backup_hero_title">আপনার খাতা থাকুক নিরাপদ</string>
+    <string name="backup_hero_subtitle">সকল তথ্য শুধু আপনার ফোনেই সংরক্ষিত থাকে। ফোন পরিবর্তন বা হারানোর ঝুঁকি এড়াতে মাঝে মাঝে ফাইলে ব্যাকআপ রাখুন।</string>
+    <string name="backup_stats_customers">মোট গ্রাহক</string>
+    <string name="backup_stats_transactions">মোট লেনদেন</string>
+    <string name="backup_last_saved_label">সর্বশেষ ব্যাকআপ</string>
+    <string name="backup_never_saved">এখনো ব্যাকআপ নেওয়া হয়নি</string>
+    <string name="backup_create_button">ব্যাকআপ ফাইল সংরক্ষণ করুন</string>
+    <string name="backup_create_hint">ফোনের স্টোরেজ বা মেমোরি কার্ডে নিরাপদ ফাইল হিসেবে রাখুন</string>
+    <string name="backup_restore_button">ফাইল থেকে পুনরুদ্ধার করুন</string>
+    <string name="backup_restore_hint">আগে সংরক্ষিত বাকির খাতা ফাইল নির্বাচন করুন</string>
+
+    <!-- Messages / Snackbars -->
+    <string name="msg_customer_added">নতুন গ্রাহক যোগ করা হয়েছে</string>
+    <string name="msg_customer_updated">গ্রাহকের তথ্য হালনাগাদ হয়েছে</string>
+    <string name="msg_customer_deleted">গ্রাহক মুছে ফেলা হয়েছে</string>
+    <string name="msg_credit_added">বাকি হিসাব যোগ করা হয়েছে</string>
+    <string name="msg_payment_added">টাকা আদায় যোগ করা হয়েছে</string>
+    <string name="msg_tx_deleted">লেনদেন মুছে ফেলা হয়েছে</string>
+    <string name="msg_backup_success">ব্যাকআপ ফাইল সফলভাবে সংরক্ষিত হয়েছে</string>
+    <string name="msg_backup_error">ব্যাকআপ সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+    <string name="msg_restore_success">ব্যাকআপ থেকে সকল তথ্য সফলভাবে পুনরুদ্ধার হয়েছে</string>
+    <string name="msg_restore_invalid">নির্বাচিত ফাইলটি সঠিক বাকির খাতা ব্যাকআপ নয়।</string>
+    <string name="msg_whatsapp_no_due">এই গ্রাহকের কোনো বাকি নেই</string>
+    <string name="msg_whatsapp_unavailable">হোয়াটসঅ্যাপ বা ব্রাউজার খোলা যায়নি</string>
+    <string name="msg_sms_unavailable">এসএমএস অ্যাপ খোলা যায়নি</string>
+    <string name="msg_call_unavailable">কল করার অ্যাপ পাওয়া যায়নি</string>
+</resources>

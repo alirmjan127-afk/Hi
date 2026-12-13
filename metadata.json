@@ -1,0 +1,6 @@
+{
+  "name": "বাকির খাতা",
+  "description": "বাংলাদেশের ছোট দোকানদারদের জন্য সহজ ও নিরাপদ অফলাইন বাকির খাতা অ্যাপ। গ্রাহকের বাকি ও জমার হিসাব, হোয়াটসঅ্যাপ রিমাইন্ডার এবং ফাইল ব্যাকআপ সুবিধা।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
